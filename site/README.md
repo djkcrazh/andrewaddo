@@ -235,11 +235,13 @@ resolves twice and the deploy 404s.
 
 ### Live
 
-**https://andrewaddo.vercel.app** -- production, built from `main`.
+**https://andrewaddo.com** -- production, built from `main`.
 
-`canonical`, `og:url` and `og:image` in `index.html` are hardcoded to that
-domain. If you add a custom domain, search-replace them, or every social
-preview silently breaks with no error anywhere.
+`canonical`, `og:url`, `og:image`, `twitter:image` and the `WebSite` JSON-LD
+block (Google's site name) in `index.html` are hardcoded to that domain. If the
+domain changes, search-replace them, or every social preview and the Google
+site name silently break with no error anywhere. `andrewaddo.vercel.app` still
+serves the same deployment as a fallback.
 
 `assets/images/og.png` is a 1200x630 shot of the home screen. Regenerate it if
 the design changes.
